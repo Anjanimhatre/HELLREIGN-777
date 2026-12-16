@@ -44,7 +44,7 @@ PlayerSettings:
   m_VirtualRealitySplashScreen: {fileID: 0}
   defaultScreenWidth: 1920
   defaultScreenHeight: 1080
-  defaultScreenWidthWeb: 2400
+  defaultScreenWidthWeb: 1200
   defaultScreenHeightWeb: 1000
   webProgressiveAssetLoading: 0
   m_StereoRenderingPath: 0
