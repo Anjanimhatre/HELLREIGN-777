@@ -15,6 +15,8 @@ namespace SlotGame
     ///   (this is how a reel can "spin forever" with so few objects).
     /// - The Reel does NOT decide the result. SlotMachine picks the winning symbol with RNG first,
     ///   then tells the reel which symbol to stop on. The animation just lands on it.
+    ///
+    /// Rows: +2 (top), +1, 0 (golden pay line, middle), -1, -2 (bottom).
     /// </summary>
     public class Reel : MonoBehaviour
     {
@@ -48,8 +50,17 @@ namespace SlotGame
         /// <summary>Raised the moment this reel has landed on its final symbol.</summary>
         public event System.Action Stopped;
 
-        /// <summary>The symbol currently sitting on the pay line (middle row).</summary>
-        public SymbolData CenterSymbol => symbols[strip[Mod(Mathf.RoundToInt(scroll), strip.Length)]];
+        /// <summary>The symbol currently sitting on the golden pay line (middle row).</summary>
+        public SymbolData CenterSymbol => GetSymbolAtRow(0);
+
+        /// <summary>
+        /// Symbol on a given row: +2 = top, +1, 0 = pay line (middle), -1, -2 = bottom.
+        /// Only accurate once the reel has stopped.
+        /// </summary>
+        public SymbolData GetSymbolAtRow(int row)
+        {
+            return symbols[strip[Mod(Mathf.RoundToInt(scroll) + row, strip.Length)]];
+        }
 
         /// <summary>Builds the strip and the symbol images. Called once by SlotMachine.</summary>
         public void Initialize(SymbolData[] symbolData)
@@ -64,7 +75,7 @@ namespace SlotGame
         /// <summary>
         /// Spins the reel for 'spinDuration' seconds, then slows down and lands on the given symbol.
         /// </summary>
-        /// <param name="targetSymbolIndex">Index into the symbols array to stop on.</param>
+        /// <param name="targetSymbolIndex">Index into the symbols array to stop on (lands on the pay line).</param>
         /// <param name="spinDuration">Seconds of full-speed spinning before the stop begins.</param>
         public IEnumerator SpinRoutine(int targetSymbolIndex, float spinDuration)
         {
@@ -107,11 +118,18 @@ namespace SlotGame
             Stopped?.Invoke();
         }
 
-        /// <summary>Makes the centre symbol grow and shrink a few times (win highlight).</summary>
-        public void StartPulse()
+        /// <summary>
+        /// Makes the symbols on the given rows grow and shrink a few times (win highlight).
+        /// Rows: +2 top ... 0 pay line ... -2 bottom. With no rows given, only the pay line pulses.
+        /// </summary>
+        public void StartPulse(params int[] rows)
         {
             StopPulse();
-            pulseRoutine = StartCoroutine(PulseRoutine());
+            if (rows == null || rows.Length == 0)
+            {
+                rows = new[] { 0 };
+            }
+            pulseRoutine = StartCoroutine(PulseRoutine(rows));
         }
 
         public void StopPulse()
@@ -123,13 +141,15 @@ namespace SlotGame
             }
             if (slotImages != null)
             {
-                slotImages[CenterSlot].rectTransform.localScale = Vector3.one;
+                foreach (Image image in slotImages)
+                {
+                    image.rectTransform.localScale = Vector3.one;
+                }
             }
         }
 
-        private IEnumerator PulseRoutine()
+        private IEnumerator PulseRoutine(int[] rows)
         {
-            RectTransform target = slotImages[CenterSlot].rectTransform;
             const float pulseTime = 0.4f;
 
             for (int i = 0; i < 3; i++)
@@ -139,13 +159,23 @@ namespace SlotGame
                 {
                     time += Time.deltaTime;
                     float scale = 1f + 0.3f * Mathf.Sin(time / pulseTime * Mathf.PI);
-                    target.localScale = Vector3.one * scale;
+                    SetRowsScale(rows, scale);
                     yield return null;
                 }
             }
 
-            target.localScale = Vector3.one;
+            SetRowsScale(rows, 1f);
             pulseRoutine = null;
+        }
+
+        private void SetRowsScale(int[] rows, float scale)
+        {
+            foreach (int row in rows)
+            {
+                int slot = CenterSlot + row;
+                if (slot < 0 || slot >= SlotCount) continue;
+                slotImages[slot].rectTransform.localScale = Vector3.one * scale;
+            }
         }
 
         /// <summary>

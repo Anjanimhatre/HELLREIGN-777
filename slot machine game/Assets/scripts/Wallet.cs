@@ -9,10 +9,12 @@ namespace SlotGame
     /// </summary>
     public class Wallet
     {
-        // The bet amounts the player can cycle through with the arrow buttons.
-        private static readonly int[] BetSteps = { 10, 20, 50, 100 };
+        // The bet amounts the player can choose. Add or remove numbers to change the options.
+        private static readonly int[] BetSteps = { 5, 10, 20, 50, 100, 200, 500 };
 
-        private int betIndex;
+        private const int DefaultBetIndex = 1; // starts on 10
+
+        private int betIndex = DefaultBetIndex;
 
         public int Balance { get; private set; }
         public int CurrentBet => BetSteps[betIndex];
@@ -56,6 +58,17 @@ namespace SlotGame
             Changed?.Invoke();
         }
 
+        /// <summary>Sets the bet to the highest option the player can afford.</summary>
+        public void SetMaxBet()
+        {
+            betIndex = 0;
+            for (int i = 0; i < BetSteps.Length; i++)
+            {
+                if (BetSteps[i] <= Balance) betIndex = i;
+            }
+            Changed?.Invoke();
+        }
+
         /// <summary>Lowers the bet if the balance has dropped below it.</summary>
         public void ClampBetToBalance()
         {
@@ -69,7 +82,7 @@ namespace SlotGame
         public void Reset(int startingBalance)
         {
             Balance = startingBalance;
-            betIndex = 0;
+            betIndex = DefaultBetIndex;
             Changed?.Invoke();
         }
     }
