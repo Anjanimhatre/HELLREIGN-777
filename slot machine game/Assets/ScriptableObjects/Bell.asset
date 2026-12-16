@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 982b2977378480d49b19d55317569702, type: 3}
   m_Name: Bell
   m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
-  symbolName: Symbol
+  symbolName: Bell
   sprite: {fileID: 21300000, guid: bbf3e251fae005b42a93729a4386637a, type: 3}
   payoutMultiplier: 12
   weight: 4
