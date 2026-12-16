@@ -45,6 +45,9 @@ namespace SlotGame
 
         public bool IsSpinning { get; private set; }
 
+        /// <summary>Raised the moment this reel has landed on its final symbol.</summary>
+        public event System.Action Stopped;
+
         /// <summary>The symbol currently sitting on the pay line (middle row).</summary>
         public SymbolData CenterSymbol => symbols[strip[Mod(Mathf.RoundToInt(scroll), strip.Length)]];
 
@@ -101,6 +104,7 @@ namespace SlotGame
             scroll = Mod(targetIndex, strip.Length);
             Render();
             IsSpinning = false;
+            Stopped?.Invoke();
         }
 
         /// <summary>Makes the centre symbol grow and shrink a few times (win highlight).</summary>

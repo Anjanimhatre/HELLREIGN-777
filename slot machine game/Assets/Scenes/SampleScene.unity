@@ -269,6 +269,7 @@ GameObject:
   - component: {fileID: 263996525}
   - component: {fileID: 263996524}
   - component: {fileID: 263996523}
+  - component: {fileID: 263996526}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -319,12 +320,14 @@ MonoBehaviour:
   - {fileID: 1545607807}
   - {fileID: 1666978168}
   uiManager: {fileID: 263996523}
+  audioManager: {fileID: 263996526}
   leverImage: {fileID: 1405170013}
   leverUpSprite: {fileID: 21300000, guid: d45d68c51f2a9ca44a90648f69c450ac, type: 3}
   leverDownSprite: {fileID: 21300000, guid: e1f7aa74f9e78504f833ecc783f60132, type: 3}
   firstReelSpinTime: 1.2
   delayBetweenReels: 0.45
   winCelebrationTime: 1.5
+  bigWinMultiplier: 25
 --- !u!4 &263996525
 Transform:
   m_ObjectHideFlags: 0
@@ -340,6 +343,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &263996526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263996522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e08bbc14e6847e46888cb5877300a09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotGame.AudioManager
+  leverClip: {fileID: 8300000, guid: 1ed9d753efad28f438fcb8e293d9aa9f, type: 3}
+  spinLoopClip: {fileID: 8300000, guid: 1b3c66e4eb0bacc4b9a713b1e8d2ec28, type: 3}
+  reelStopClip: {fileID: 8300000, guid: 8364f17cd2bf99744b35bbe261bd486d, type: 3}
+  winClip: {fileID: 8300000, guid: d269a8d32d457554e8a07f1d8feae802, type: 3}
+  bigWinClip: {fileID: 8300000, guid: faefa21de1a8dbc42818e99a6529e835, type: 3}
+  loseClip: {fileID: 8300000, guid: 3c1fd0489661edc48ae4dcc6bce8c456, type: 3}
+  clickClip: {fileID: 8300000, guid: adc2fcca136c70c438efba5594c537a3, type: 3}
+  sfxVolume: 0.8
+  spinLoopVolume: 0.35
 --- !u!1 &462543913
 GameObject:
   m_ObjectHideFlags: 0

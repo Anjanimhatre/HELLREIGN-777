@@ -21,6 +21,7 @@ namespace SlotGame
         [Header("Scene References")]
         [SerializeField] private Reel[] reels;
         [SerializeField] private UIManager uiManager;
+        [SerializeField] private AudioManager audioManager;
 
         [Header("Lever")]
         [SerializeField] private Image leverImage;
@@ -32,6 +33,10 @@ namespace SlotGame
         [SerializeField] private float firstReelSpinTime = 1.2f;
         [SerializeField] private float delayBetweenReels = 0.45f;
         [SerializeField] private float winCelebrationTime = 1.5f;
+
+        [Header("Audio")]
+        [Tooltip("Wins paying this multiplier or more play the big-win sound.")]
+        [SerializeField] private int bigWinMultiplier = 25;
 
         private Wallet wallet;
         private System.Random rng;
@@ -46,11 +51,12 @@ namespace SlotGame
             foreach (Reel reel in reels)
             {
                 reel.Initialize(symbols);
+                reel.Stopped += audioManager.PlayReelStop; // a thud each time a reel lands
             }
 
             uiManager.SpinRequested += OnSpinRequested;
-            uiManager.BetUpRequested += wallet.IncreaseBet;
-            uiManager.BetDownRequested += wallet.DecreaseBet;
+            uiManager.BetUpRequested += OnBetUpRequested;
+            uiManager.BetDownRequested += OnBetDownRequested;
 
             RefreshUI();
             uiManager.SetWin(0);
@@ -63,6 +69,18 @@ namespace SlotGame
             {
                 StartCoroutine(SpinRoutine());
             }
+        }
+
+        private void OnBetUpRequested()
+        {
+            audioManager.PlayClick();
+            wallet.IncreaseBet();
+        }
+
+        private void OnBetDownRequested()
+        {
+            audioManager.PlayClick();
+            wallet.DecreaseBet();
         }
 
         private IEnumerator SpinRoutine()
@@ -78,6 +96,8 @@ namespace SlotGame
             uiManager.SetControlsInteractable(false);
             uiManager.SetWin(0);
             uiManager.ShowMessage("Good luck!");
+            audioManager.PlayLever();
+            audioManager.StartSpinLoop();
 
             foreach (Reel reel in reels)
             {
@@ -102,6 +122,8 @@ namespace SlotGame
                 yield return null;
             }
 
+            audioManager.StopSpinLoop();
+
             // 4. Check the pay line and pay out.
             if (IsWinningSpin(out SymbolData winningSymbol))
             {
@@ -110,6 +132,16 @@ namespace SlotGame
 
                 uiManager.ShowMessage("YOU WIN!  " + winningSymbol.SymbolName + " x" + winningSymbol.PayoutMultiplier);
                 uiManager.AnimateWin(payout);
+
+                if (winningSymbol.PayoutMultiplier >= bigWinMultiplier)
+                {
+                    audioManager.PlayBigWin();
+                }
+                else
+                {
+                    audioManager.PlayWin();
+                }
+
                 foreach (Reel reel in reels)
                 {
                     reel.StartPulse();
@@ -120,6 +152,7 @@ namespace SlotGame
             else
             {
                 uiManager.ShowMessage("No win. Try again!");
+                audioManager.PlayLose();
             }
 
             // If the balance fell below the chosen bet, lower the bet. If the player is broke, restart.
