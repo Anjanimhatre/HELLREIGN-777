@@ -163,6 +163,10 @@ namespace SlotGame
             {
                 coinShower.Burst(isBigWin ? 80 : 20, isBigWin ? 1.4f : 0.7f);
             }
+            else
+            {
+                Debug.LogWarning("CoinShower is not assigned on UIManager, so no coins will fall.");
+            }
 
             if (isBigWin)
             {

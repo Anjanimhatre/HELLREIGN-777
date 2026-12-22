@@ -2,7 +2,6 @@
 
 A three-reel slot machine built in Unity 6 for the Slot Game assignment. Pick a bet, pull the lever (or press **SPIN**), and win when all three reels show the same symbol on any of the three visible rows. Seven-Seven-Seven on the golden pay line is the **JACKPOT**.
 
-<!-- **Play online:** https://YOUR-USERNAME.github.io/YOUR-REPO/Build/WebGL/index.html -->
 
 ## Game Overview
 

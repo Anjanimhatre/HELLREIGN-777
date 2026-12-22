@@ -1,0 +1,471 @@
+fileFormatVersion: 2
+guid: ba8fc61497e1dc04bbde578689660d10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1849935359513823148
+    second: Crimson Gem Leaf Crest_0
+  - first:
+      213: -7458669923908425712
+    second: Crimson Gem Leaf Crest_1
+  - first:
+      213: -961487954570331517
+    second: Crimson Gem Leaf Crest_2
+  - first:
+      213: 7246316798011476829
+    second: Crimson Gem Leaf Crest_3
+  - first:
+      213: 7142409428965672462
+    second: Crimson Gem Leaf Crest_4
+  - first:
+      213: -5284786773372589705
+    second: Crimson Gem Leaf Crest_5
+  - first:
+      213: 1326127661080719613
+    second: Crimson Gem Leaf Crest_6
+  - first:
+      213: 5873360770197220326
+    second: Crimson Gem Leaf Crest_7
+  - first:
+      213: -7860338505876200771
+    second: Crimson Gem Leaf Crest_8
+  - first:
+      213: -199509806627911774
+    second: Crimson Gem Leaf Crest_9
+  - first:
+      213: 2486927671594787601
+    second: Crimson Gem Leaf Crest_10
+  - first:
+      213: -9002716384075159520
+    second: Crimson Gem Leaf Crest_11
+  - first:
+      213: -6922384371689357374
+    second: Crimson Gem Leaf Crest_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1498
+        height: 1037
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca78149786a4ca910800000000000000
+      internalID: 1849935359513823148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_1
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 779
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0186c80d83b7d7890800000000000000
+      internalID: -7458669923908425712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_2
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 766
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ab40caccb18a2f0800000000000000
+      internalID: -961487954570331517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_3
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 763
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b8b633cb6109460800000000000000
+      internalID: 7246316798011476829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_4
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 679
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0646e5988fee1360800000000000000
+      internalID: 7142409428965672462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_5
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 648
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779a17bfd6aa8a6b0800000000000000
+      internalID: -5284786773372589705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_6
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 347
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df03985e41a576210800000000000000
+      internalID: 1326127661080719613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_7
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 347
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebe159808e528150800000000000000
+      internalID: 5873360770197220326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_8
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 355
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2ace656c77ae290800000000000000
+      internalID: -7860338505876200771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_9
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 291
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a78cbe43e23b3df0800000000000000
+      internalID: -199509806627911774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_10
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 290
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1132f7f7a87538220800000000000000
+      internalID: 2486927671594787601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_11
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 250
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0286c99a52def0380800000000000000
+      internalID: -9002716384075159520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson Gem Leaf Crest_12
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 15
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf7dbe1710ceef90800000000000000
+      internalID: -6922384371689357374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crimson Gem Leaf Crest_0: 1849935359513823148
+      Crimson Gem Leaf Crest_1: -7458669923908425712
+      Crimson Gem Leaf Crest_10: 2486927671594787601
+      Crimson Gem Leaf Crest_11: -9002716384075159520
+      Crimson Gem Leaf Crest_12: -6922384371689357374
+      Crimson Gem Leaf Crest_2: -961487954570331517
+      Crimson Gem Leaf Crest_3: 7246316798011476829
+      Crimson Gem Leaf Crest_4: 7142409428965672462
+      Crimson Gem Leaf Crest_5: -5284786773372589705
+      Crimson Gem Leaf Crest_6: 1326127661080719613
+      Crimson Gem Leaf Crest_7: 5873360770197220326
+      Crimson Gem Leaf Crest_8: -7860338505876200771
+      Crimson Gem Leaf Crest_9: -199509806627911774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

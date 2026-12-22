@@ -35,8 +35,8 @@ namespace SlotGame
         [Tooltip("How far the reel bounces past its stop position (0 = no bounce).")]
         [SerializeField, Min(0f)] private float overshoot = 0.8f;
 
-        private const int SlotCount = 5;           // Image objects: rows -2, -1, 0, +1, +2 around the centre
-        private const int CenterSlot = 2;          // index of the centre row inside slotImages
+        private const int SlotCount =3;           // Image objects: rows  -1, 0, +1, around the centre
+        private const int CenterSlot = 1;          // index of the centre row inside slotImages
         private const int CopiesPerSymbol = 3;     // how many times each symbol appears on the strip
 
         private SymbolData[] symbols;

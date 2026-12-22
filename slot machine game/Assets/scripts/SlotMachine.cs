@@ -17,6 +17,7 @@ namespace SlotGame
     ///   - The middle row (row 0) is the golden pay line.
     ///   - The jackpot symbol (Seven) on the golden pay line is a BIG WIN / JACKPOT.
     ///   - Each winning row pays: bet x that symbol's payout multiplier.
+    ///   - The golden strip is shown only on the rows that win.
     /// Because the pay line result is chosen first, the animation can never change it.
     /// </summary>
     public class SlotMachine : MonoBehaviour
@@ -35,12 +36,20 @@ namespace SlotGame
         [SerializeField] private Sprite leverUpSprite;
         [SerializeField] private Sprite leverDownSprite;
 
+        [Header("Win Row Highlights")]
+        [Tooltip("Golden strips in this order: top, middle (pay line), bottom. Shown only on winning rows.")]
+        [SerializeField] private GameObject[] rowHighlights;
+
         [Header("Timing (seconds)")]
         [Tooltip("Full-speed spin time of the first reel. Later reels spin longer, so they stop one after another.")]
         [SerializeField] private float firstReelSpinTime = 1.2f;
         [SerializeField] private float delayBetweenReels = 0.45f;
         [SerializeField] private float winCelebrationTime = 1.5f;
         [SerializeField] private float bigWinCelebrationTime = 3.2f;
+
+        [Header("TESTING ONLY")]
+        [Tooltip("When ticked, every spin lands the jackpot symbol (777) on the middle row so you can test the coin shower. UNTICK before building the final game!")]
+        [SerializeField] private bool forceJackpotForTesting = false;
 
         // Rows to check, top to bottom. Row 0 is the golden pay line (middle).
         private static readonly int[] RowsToCheck = { 1, 0, -1 };
@@ -67,6 +76,7 @@ namespace SlotGame
             uiManager.BetDownRequested += OnBetDownRequested;
             uiManager.MaxBetRequested += OnMaxBetRequested;
 
+            SetRowHighlights(null);
             RefreshUI();
             uiManager.SetWin(0);
             uiManager.ShowMessage("Press SPIN or pull the lever!");
@@ -119,6 +129,7 @@ namespace SlotGame
             {
                 reel.StopPulse();
             }
+            SetRowHighlights(null);
 
             // 2. Decide the pay line result first (RNG), then 3. animate the reels towards it.
             int[] results = RollResults();
@@ -176,6 +187,8 @@ namespace SlotGame
                     audioManager.PlayWin();
                 }
 
+                SetRowHighlights(winningRows); // golden strip only on the winning rows
+
                 int[] rowsToPulse = winningRows.ToArray();
                 foreach (Reel reel in reels)
                 {
@@ -207,6 +220,18 @@ namespace SlotGame
         private int[] RollResults()
         {
             int[] results = new int[reels.Length];
+
+            // TESTING: put the jackpot symbol (777) on the middle row of every reel.
+            if (forceJackpotForTesting)
+            {
+                int jackpotIndex = System.Array.IndexOf(symbols, GetJackpotSymbol());
+                for (int i = 0; i < results.Length; i++)
+                {
+                    results[i] = jackpotIndex;
+                }
+                return results;
+            }
+
             for (int i = 0; i < results.Length; i++)
             {
                 results[i] = PickWeightedSymbolIndex();
@@ -255,6 +280,17 @@ namespace SlotGame
                 if (symbol.PayoutMultiplier > top.PayoutMultiplier) top = symbol;
             }
             return top;
+        }
+
+        /// <summary>Shows the golden strip only on the given winning rows (null hides all).</summary>
+        private void SetRowHighlights(List<int> rows)
+        {
+            if (rowHighlights == null) return;
+            for (int i = 0; i < rowHighlights.Length && i < RowsToCheck.Length; i++)
+            {
+                if (rowHighlights[i] == null) continue;
+                rowHighlights[i].SetActive(rows != null && rows.Contains(RowsToCheck[i]));
+            }
         }
 
         private bool AnyReelSpinning()

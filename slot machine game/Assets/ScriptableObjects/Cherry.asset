@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Cherry
   m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
   symbolName: Cherry
-  sprite: {fileID: 21300000, guid: 630042d27c3b4e940a568f83c1219e63, type: 3}
+  sprite: {fileID: 1849935359513823148, guid: ba8fc61497e1dc04bbde578689660d10, type: 3}
   payoutMultiplier: 6
   weight: 5

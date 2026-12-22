@@ -1,0 +1,653 @@
+fileFormatVersion: 2
+guid: f26c0a99b8db2cd4cadf9c46c3b539a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8186304669556670698
+    second: Mega Jackpot Congratulations Banner_0
+  - first:
+      213: 8914618223605771751
+    second: Mega Jackpot Congratulations Banner_1
+  - first:
+      213: -7790839398955563037
+    second: Mega Jackpot Congratulations Banner_2
+  - first:
+      213: 291855205195468481
+    second: Mega Jackpot Congratulations Banner_3
+  - first:
+      213: -3368751927272276970
+    second: Mega Jackpot Congratulations Banner_4
+  - first:
+      213: -7475670589471954970
+    second: Mega Jackpot Congratulations Banner_5
+  - first:
+      213: -4177810372715120385
+    second: Mega Jackpot Congratulations Banner_6
+  - first:
+      213: -4873039648159114784
+    second: Mega Jackpot Congratulations Banner_7
+  - first:
+      213: -4225960879533394465
+    second: Mega Jackpot Congratulations Banner_8
+  - first:
+      213: 4689985292958395880
+    second: Mega Jackpot Congratulations Banner_9
+  - first:
+      213: 875706307715924527
+    second: Mega Jackpot Congratulations Banner_10
+  - first:
+      213: -762268407286045677
+    second: Mega Jackpot Congratulations Banner_11
+  - first:
+      213: 8569390725221841419
+    second: Mega Jackpot Congratulations Banner_12
+  - first:
+      213: -4054548417686173935
+    second: Mega Jackpot Congratulations Banner_13
+  - first:
+      213: 5260072871274836799
+    second: Mega Jackpot Congratulations Banner_14
+  - first:
+      213: -532486666555897936
+    second: Mega Jackpot Congratulations Banner_15
+  - first:
+      213: 3016845448559915452
+    second: Mega Jackpot Congratulations Banner_16
+  - first:
+      213: 4583750984298987250
+    second: Mega Jackpot Congratulations Banner_17
+  - first:
+      213: 394042087451460530
+    second: Mega Jackpot Congratulations Banner_18
+  - first:
+      213: 1423872263843524996
+    second: Mega Jackpot Congratulations Banner_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 2139
+        height: 721
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ff3f3a647646e80800000000000000
+      internalID: -8186304669556670698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 530
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edee3eea0617bb70800000000000000
+      internalID: 8914618223605771751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_2
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 463
+        width: 96
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7c22328d061e390800000000000000
+      internalID: -7790839398955563037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 441
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce468743c0ec0400800000000000000
+      internalID: 291855205195468481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 453
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cf58678f9cf31d0800000000000000
+      internalID: -3368751927272276970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_5
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 454
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e760b8e435114890800000000000000
+      internalID: -7475670589471954970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_6
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 450
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff87f5bd99f6506c0800000000000000
+      internalID: -4177810372715120385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_7
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 427
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9d41b224c7f5cb0800000000000000
+      internalID: -4873039648159114784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_8
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 449
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5f6bc58fe5a55c0800000000000000
+      internalID: -4225960879533394465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_9
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed679c76cc261140800000000000000
+      internalID: 4689985292958395880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_10
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 401
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f220af64f32272c00800000000000000
+      internalID: 875706307715924527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_11
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 417
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31466381ce0eb65f0800000000000000
+      internalID: -762268407286045677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_12
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 417
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aff5646779ce670800000000000000
+      internalID: 8569390725221841419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_13
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 389
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117813f22b95bb7c0800000000000000
+      internalID: -4054548417686173935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_14
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 401
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33710948688ff840800000000000000
+      internalID: 5260072871274836799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7cd40b23a3c98f0800000000000000
+      internalID: -532486666555897936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1faa793fcfdd920800000000000000
+      internalID: 3016845448559915452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fefcf50c31cc9f30800000000000000
+      internalID: 4583750984298987250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_18
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b30919d03be77500800000000000000
+      internalID: 394042087451460530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mega Jackpot Congratulations Banner_19
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481bceba74c92c310800000000000000
+      internalID: 1423872263843524996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mega Jackpot Congratulations Banner_0: -8186304669556670698
+      Mega Jackpot Congratulations Banner_1: 8914618223605771751
+      Mega Jackpot Congratulations Banner_10: 875706307715924527
+      Mega Jackpot Congratulations Banner_11: -762268407286045677
+      Mega Jackpot Congratulations Banner_12: 8569390725221841419
+      Mega Jackpot Congratulations Banner_13: -4054548417686173935
+      Mega Jackpot Congratulations Banner_14: 5260072871274836799
+      Mega Jackpot Congratulations Banner_15: -532486666555897936
+      Mega Jackpot Congratulations Banner_16: 3016845448559915452
+      Mega Jackpot Congratulations Banner_17: 4583750984298987250
+      Mega Jackpot Congratulations Banner_18: 394042087451460530
+      Mega Jackpot Congratulations Banner_19: 1423872263843524996
+      Mega Jackpot Congratulations Banner_2: -7790839398955563037
+      Mega Jackpot Congratulations Banner_3: 291855205195468481
+      Mega Jackpot Congratulations Banner_4: -3368751927272276970
+      Mega Jackpot Congratulations Banner_5: -7475670589471954970
+      Mega Jackpot Congratulations Banner_6: -4177810372715120385
+      Mega Jackpot Congratulations Banner_7: -4873039648159114784
+      Mega Jackpot Congratulations Banner_8: -4225960879533394465
+      Mega Jackpot Congratulations Banner_9: 4689985292958395880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,1589 @@
+fileFormatVersion: 2
+guid: a4e6d19bb1e10c549824f800b802641f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7464343736367002127
+    second: Golden Ornate Game Control Bar_0
+  - first:
+      213: 6322440488436199301
+    second: Golden Ornate Game Control Bar_1
+  - first:
+      213: -997107811158552406
+    second: Golden Ornate Game Control Bar_2
+  - first:
+      213: 1210727309643167765
+    second: Golden Ornate Game Control Bar_3
+  - first:
+      213: 3736326590353301629
+    second: Golden Ornate Game Control Bar_4
+  - first:
+      213: -659183096108333974
+    second: Golden Ornate Game Control Bar_5
+  - first:
+      213: -5638936114973958433
+    second: Golden Ornate Game Control Bar_6
+  - first:
+      213: -1934653228625151839
+    second: Golden Ornate Game Control Bar_7
+  - first:
+      213: 2394686313926834073
+    second: Golden Ornate Game Control Bar_8
+  - first:
+      213: -9055515353322259691
+    second: Golden Ornate Game Control Bar_9
+  - first:
+      213: -8497129931711974161
+    second: Golden Ornate Game Control Bar_10
+  - first:
+      213: 7271066325433869488
+    second: Golden Ornate Game Control Bar_11
+  - first:
+      213: 8982549459289258961
+    second: Golden Ornate Game Control Bar_12
+  - first:
+      213: 7815921173083922718
+    second: Golden Ornate Game Control Bar_13
+  - first:
+      213: -6898603989412371474
+    second: Golden Ornate Game Control Bar_14
+  - first:
+      213: 6166690136460194326
+    second: Golden Ornate Game Control Bar_15
+  - first:
+      213: -4226749654639316034
+    second: Golden Ornate Game Control Bar_16
+  - first:
+      213: -5280795194743107066
+    second: Golden Ornate Game Control Bar_17
+  - first:
+      213: 3064467379021668113
+    second: Golden Ornate Game Control Bar_18
+  - first:
+      213: -1341891400867840425
+    second: Golden Ornate Game Control Bar_19
+  - first:
+      213: 2270317942513284878
+    second: Golden Ornate Game Control Bar_20
+  - first:
+      213: -8591998548028412865
+    second: Golden Ornate Game Control Bar_21
+  - first:
+      213: -1832771099691220704
+    second: Golden Ornate Game Control Bar_22
+  - first:
+      213: 338493505935748834
+    second: Golden Ornate Game Control Bar_23
+  - first:
+      213: -6780025369122770566
+    second: Golden Ornate Game Control Bar_24
+  - first:
+      213: 6156626913153297686
+    second: Golden Ornate Game Control Bar_25
+  - first:
+      213: -7797320809643415518
+    second: Golden Ornate Game Control Bar_26
+  - first:
+      213: -4435210035264400648
+    second: Golden Ornate Game Control Bar_27
+  - first:
+      213: 7917084454509638428
+    second: Golden Ornate Game Control Bar_28
+  - first:
+      213: -8750101571745517132
+    second: Golden Ornate Game Control Bar_29
+  - first:
+      213: -3704203781490305353
+    second: Golden Ornate Game Control Bar_30
+  - first:
+      213: -2217098735769830981
+    second: Golden Ornate Game Control Bar_31
+  - first:
+      213: -7734292704258884679
+    second: Golden Ornate Game Control Bar_32
+  - first:
+      213: -5107386487113814763
+    second: Golden Ornate Game Control Bar_33
+  - first:
+      213: 4326991116836967773
+    second: Golden Ornate Game Control Bar_34
+  - first:
+      213: 401048614993791734
+    second: Golden Ornate Game Control Bar_35
+  - first:
+      213: -3042540719252083488
+    second: Golden Ornate Game Control Bar_36
+  - first:
+      213: -7897912141673693090
+    second: Golden Ornate Game Control Bar_37
+  - first:
+      213: -3943400190178487132
+    second: Golden Ornate Game Control Bar_38
+  - first:
+      213: -6914194476802733912
+    second: Golden Ornate Game Control Bar_39
+  - first:
+      213: 2980179939353421843
+    second: Golden Ornate Game Control Bar_40
+  - first:
+      213: -6944097268926666171
+    second: Golden Ornate Game Control Bar_41
+  - first:
+      213: 4930678368922527133
+    second: Golden Ornate Game Control Bar_42
+  - first:
+      213: 9112029280109325801
+    second: Golden Ornate Game Control Bar_43
+  - first:
+      213: -7107943466260145942
+    second: Golden Ornate Game Control Bar_44
+  - first:
+      213: -3720975397528493088
+    second: Golden Ornate Game Control Bar_45
+  - first:
+      213: 1506801525248808615
+    second: Golden Ornate Game Control Bar_46
+  - first:
+      213: 574148633876924243
+    second: Golden Ornate Game Control Bar_47
+  - first:
+      213: -6744997775717691714
+    second: Golden Ornate Game Control Bar_48
+  - first:
+      213: 5962611738176289074
+    second: Golden Ornate Game Control Bar_49
+  - first:
+      213: -3967837991267073396
+    second: Golden Ornate Game Control Bar_50
+  - first:
+      213: 5527946997422298349
+    second: Golden Ornate Game Control Bar_51
+  - first:
+      213: 4637787954873169274
+    second: Golden Ornate Game Control Bar_52
+  - first:
+      213: 647536436893036581
+    second: Golden Ornate Game Control Bar_53
+  - first:
+      213: 7681565330002475353
+    second: Golden Ornate Game Control Bar_54
+  - first:
+      213: -8149449520049606740
+    second: Golden Ornate Game Control Bar_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 2111
+        height: 694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f023197941da69760800000000000000
+      internalID: 7464343736367002127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 659
+        width: 116
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f69c26022ddb750800000000000000
+      internalID: 6322440488436199301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_2
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 679
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa090298abf8922f0800000000000000
+      internalID: -997107811158552406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 665
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518352bc21e5dc010800000000000000
+      internalID: 1210727309643167765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_4
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 669
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70eadeec391ad330800000000000000
+      internalID: 3736326590353301629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_5
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 687
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a644582777c1ad6f0800000000000000
+      internalID: -659183096108333974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_6
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 681
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde1bd3da797eb1b0800000000000000
+      internalID: -5638936114973958433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_7
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 644
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a83c38832bb625e0800000000000000
+      internalID: -1934653228625151839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_8
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 638
+        width: 112
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9973912d382ab3120800000000000000
+      internalID: 2394686313926834073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_9
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 675
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b712ba3c8545280800000000000000
+      internalID: -9055515353322259691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_10
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 677
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4f7f9c851241a80800000000000000
+      internalID: -8497129931711974161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_11
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 685
+        width: 69
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46ac99c4408e460800000000000000
+      internalID: 7271066325433869488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_12
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 626
+        width: 60
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db3052442d68ac70800000000000000
+      internalID: 8982549459289258961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_13
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 675
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e112f1a75eab77c60800000000000000
+      internalID: 7815921173083922718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_14
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 661
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3abf4d83c3340a0800000000000000
+      internalID: -6898603989412371474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_15
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 664
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6127d9fa10c749550800000000000000
+      internalID: 6166690136460194326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_16
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 632
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3f7b855919755c0800000000000000
+      internalID: -4226749654639316034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_17
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 665
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6025fbdcfb8d6b6b0800000000000000
+      internalID: -5280795194743107066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_18
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 651
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fdb5058dc278a20800000000000000
+      internalID: 3064467379021668113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_19
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 644
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75efe1c61e4a06de0800000000000000
+      internalID: -1341891400867840425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_20
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 642
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0733bad32ac18f10800000000000000
+      internalID: 2270317942513284878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_21
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 646
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c281ac7d613c880800000000000000
+      internalID: -8591998548028412865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_22
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 621
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0218d403560b096e0800000000000000
+      internalID: -1832771099691220704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_23
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 627
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eea31cdc0292b400800000000000000
+      internalID: 338493505935748834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_24
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 637
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71fc4159d288e1a0800000000000000
+      internalID: -6780025369122770566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_25
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 634
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dac1dee8bb07550800000000000000
+      internalID: 6156626913153297686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_26
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 631
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228617d190a5ac390800000000000000
+      internalID: -7797320809643415518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_27
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 636
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f251dfb8f7f272c0800000000000000
+      internalID: -4435210035264400648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_28
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 609
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1370d76d522fdd60800000000000000
+      internalID: 7917084454509638428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_29
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b175830bf4619680800000000000000
+      internalID: -8750101571745517132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_30
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b69c945946089cc0800000000000000
+      internalID: -3704203781490305353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_31
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 89
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9b87e42784b31e0800000000000000
+      internalID: -2217098735769830981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_32
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 71
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbf0c573c54aa490800000000000000
+      internalID: -7734292704258884679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_33
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 73
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d63f0dc0bee19b0800000000000000
+      internalID: -5107386487113814763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_34
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 77
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d559651de7f8c0c30800000000000000
+      internalID: 4326991116836967773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_35
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa0e5a279fc09500800000000000000
+      internalID: 401048614993791734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_36
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 67
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec615ef559b6c5d0800000000000000
+      internalID: -3042540719252083488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_37
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 61
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e508b4880caf46290800000000000000
+      internalID: -7897912141673693090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_38
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 69
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a414398b6a3649c0800000000000000
+      internalID: -3943400190178487132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_39
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 61
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8843e91c8db00a0800000000000000
+      internalID: -6914194476802733912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_40
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 37
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318e7eb7dd9bb5920800000000000000
+      internalID: 2980179939353421843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_41
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 39
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54aadd7435c91af90800000000000000
+      internalID: -6944097268926666171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_42
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 21
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9564594ad94d6440800000000000000
+      internalID: 4930678368922527133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_43
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edefd74a5e647e70800000000000000
+      internalID: 9112029280109325801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_44
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 31
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae85102b3138b5d90800000000000000
+      internalID: -7107943466260145942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_45
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 33
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3a85c27907c5cc0800000000000000
+      internalID: -3720975397528493088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_46
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6d87bf00c39e410800000000000000
+      internalID: 1506801525248808615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_47
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 31
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357828af329c7f700800000000000000
+      internalID: 574148633876924243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_48
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe0c8f6244f462a0800000000000000
+      internalID: -6744997775717691714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_49
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 7
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239729bd8c37fb250800000000000000
+      internalID: 5962611738176289074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_50
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c820a349e586fe8c0800000000000000
+      internalID: -3967837991267073396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_51
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 17
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de41b8e718637bc40800000000000000
+      internalID: 5527946997422298349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_52
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 23
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75fcc9a29bbc5040800000000000000
+      internalID: 4637787954873169274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_53
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520b12465f28cf800800000000000000
+      internalID: 647536436893036581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_54
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 21
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959f0cd08f66a9a60800000000000000
+      internalID: 7681565330002475353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Ornate Game Control Bar_55
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 9
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf2772d6d657ee80800000000000000
+      internalID: -8149449520049606740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golden Ornate Game Control Bar_0: 7464343736367002127
+      Golden Ornate Game Control Bar_1: 6322440488436199301
+      Golden Ornate Game Control Bar_10: -8497129931711974161
+      Golden Ornate Game Control Bar_11: 7271066325433869488
+      Golden Ornate Game Control Bar_12: 8982549459289258961
+      Golden Ornate Game Control Bar_13: 7815921173083922718
+      Golden Ornate Game Control Bar_14: -6898603989412371474
+      Golden Ornate Game Control Bar_15: 6166690136460194326
+      Golden Ornate Game Control Bar_16: -4226749654639316034
+      Golden Ornate Game Control Bar_17: -5280795194743107066
+      Golden Ornate Game Control Bar_18: 3064467379021668113
+      Golden Ornate Game Control Bar_19: -1341891400867840425
+      Golden Ornate Game Control Bar_2: -997107811158552406
+      Golden Ornate Game Control Bar_20: 2270317942513284878
+      Golden Ornate Game Control Bar_21: -8591998548028412865
+      Golden Ornate Game Control Bar_22: -1832771099691220704
+      Golden Ornate Game Control Bar_23: 338493505935748834
+      Golden Ornate Game Control Bar_24: -6780025369122770566
+      Golden Ornate Game Control Bar_25: 6156626913153297686
+      Golden Ornate Game Control Bar_26: -7797320809643415518
+      Golden Ornate Game Control Bar_27: -4435210035264400648
+      Golden Ornate Game Control Bar_28: 7917084454509638428
+      Golden Ornate Game Control Bar_29: -8750101571745517132
+      Golden Ornate Game Control Bar_3: 1210727309643167765
+      Golden Ornate Game Control Bar_30: -3704203781490305353
+      Golden Ornate Game Control Bar_31: -2217098735769830981
+      Golden Ornate Game Control Bar_32: -7734292704258884679
+      Golden Ornate Game Control Bar_33: -5107386487113814763
+      Golden Ornate Game Control Bar_34: 4326991116836967773
+      Golden Ornate Game Control Bar_35: 401048614993791734
+      Golden Ornate Game Control Bar_36: -3042540719252083488
+      Golden Ornate Game Control Bar_37: -7897912141673693090
+      Golden Ornate Game Control Bar_38: -3943400190178487132
+      Golden Ornate Game Control Bar_39: -6914194476802733912
+      Golden Ornate Game Control Bar_4: 3736326590353301629
+      Golden Ornate Game Control Bar_40: 2980179939353421843
+      Golden Ornate Game Control Bar_41: -6944097268926666171
+      Golden Ornate Game Control Bar_42: 4930678368922527133
+      Golden Ornate Game Control Bar_43: 9112029280109325801
+      Golden Ornate Game Control Bar_44: -7107943466260145942
+      Golden Ornate Game Control Bar_45: -3720975397528493088
+      Golden Ornate Game Control Bar_46: 1506801525248808615
+      Golden Ornate Game Control Bar_47: 574148633876924243
+      Golden Ornate Game Control Bar_48: -6744997775717691714
+      Golden Ornate Game Control Bar_49: 5962611738176289074
+      Golden Ornate Game Control Bar_5: -659183096108333974
+      Golden Ornate Game Control Bar_50: -3967837991267073396
+      Golden Ornate Game Control Bar_51: 5527946997422298349
+      Golden Ornate Game Control Bar_52: 4637787954873169274
+      Golden Ornate Game Control Bar_53: 647536436893036581
+      Golden Ornate Game Control Bar_54: 7681565330002475353
+      Golden Ornate Game Control Bar_55: -8149449520049606740
+      Golden Ornate Game Control Bar_6: -5638936114973958433
+      Golden Ornate Game Control Bar_7: -1934653228625151839
+      Golden Ornate Game Control Bar_8: 2394686313926834073
+      Golden Ornate Game Control Bar_9: -9055515353322259691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

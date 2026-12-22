@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: 0e88a75226bc8dc4f8c93ceb590432c6
+guid: f88a7922719908d4ea6ad9a899299514
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1933508977742736135
-    second: slot_machine_buttons-02_0
+      213: 5440756733410534665
+    second: Lever_separate_when_pressed_down_ac297c2a_0
   - first:
-      213: -2799173402720176896
-    second: slot_machine_buttons-02_1
+      213: -2556515056012894668
+    second: Lever_separate_when_pressed_down_ac297c2a_1
   - first:
-      213: -39037251207825769
-    second: slot_machine_buttons-02_2
+      213: 1314269813408203787
+    second: Lever_separate_when_pressed_down_ac297c2a_2
   - first:
-      213: -7035828468125977752
-    second: slot_machine_buttons-02_3
+      213: -5836348159154661628
+    second: Lever_separate_when_pressed_down_ac297c2a_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,7 +55,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -86,7 +86,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,13 +124,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: slot_machine_buttons-02_0
+      name: Lever_separate_when_pressed_down_ac297c2a_0
       rect:
         serializedVersion: 2
-        x: 14
-        y: 780
-        width: 227
-        height: 226
+        x: 13
+        y: 0
+        width: 1170
+        height: 753
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -139,20 +139,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 70b626ccb2435da10800000000000000
-      internalID: 1933508977742736135
+      spriteID: 905ef343c63718b40800000000000000
+      internalID: 5440756733410534665
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: slot_machine_buttons-02_1
+      name: Lever_separate_when_pressed_down_ac297c2a_1
       rect:
         serializedVersion: 2
-        x: 14
-        y: 523
-        width: 226
-        height: 227
+        x: 489
+        y: 632
+        width: 30
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -161,20 +161,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0057422fe965729d0800000000000000
-      internalID: -2799173402720176896
+      spriteID: 43ed96ff91f658cd0800000000000000
+      internalID: -2556515056012894668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: slot_machine_buttons-02_2
+      name: Lever_separate_when_pressed_down_ac297c2a_2
       rect:
         serializedVersion: 2
-        x: 14
-        y: 268
-        width: 227
-        height: 225
+        x: 518
+        y: 633
+        width: 12
+        height: 7
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -183,20 +183,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 796ffbca3df457ff0800000000000000
-      internalID: -39037251207825769
+      spriteID: b0407379e693d3210800000000000000
+      internalID: 1314269813408203787
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: slot_machine_buttons-02_3
+      name: Lever_separate_when_pressed_down_ac297c2a_3
       rect:
         serializedVersion: 2
-        x: 15
-        y: 11
-        width: 227
-        height: 226
+        x: 1192
+        y: 99
+        width: 118
+        height: 92
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -205,8 +205,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 86335c02947bb5e90800000000000000
-      internalID: -7035828468125977752
+      spriteID: 407d4148540210fa0800000000000000
+      internalID: -5836348159154661628
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -225,10 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      slot_machine_buttons-02_0: 1933508977742736135
-      slot_machine_buttons-02_1: -2799173402720176896
-      slot_machine_buttons-02_2: -39037251207825769
-      slot_machine_buttons-02_3: -7035828468125977752
+      Lever_separate_when_pressed_down_ac297c2a_0: 5440756733410534665
+      Lever_separate_when_pressed_down_ac297c2a_1: -2556515056012894668
+      Lever_separate_when_pressed_down_ac297c2a_2: 1314269813408203787
+      Lever_separate_when_pressed_down_ac297c2a_3: -5836348159154661628
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,939 @@
+fileFormatVersion: 2
+guid: 4e440264033db1a41855278c188b267a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4071082616741446567
+    second: Ornate Gold Sci-Fi UI Panel_0
+  - first:
+      213: -2454100552215966278
+    second: Ornate Gold Sci-Fi UI Panel_1
+  - first:
+      213: 7915919090247577082
+    second: Ornate Gold Sci-Fi UI Panel_2
+  - first:
+      213: 6972502221289386520
+    second: Ornate Gold Sci-Fi UI Panel_3
+  - first:
+      213: -8421882994103265318
+    second: Ornate Gold Sci-Fi UI Panel_4
+  - first:
+      213: -3315076708108031312
+    second: Ornate Gold Sci-Fi UI Panel_5
+  - first:
+      213: 4000574306632105733
+    second: Ornate Gold Sci-Fi UI Panel_6
+  - first:
+      213: 8480728688590592574
+    second: Ornate Gold Sci-Fi UI Panel_7
+  - first:
+      213: -4218980990514095264
+    second: Ornate Gold Sci-Fi UI Panel_8
+  - first:
+      213: -214379746599058100
+    second: Ornate Gold Sci-Fi UI Panel_9
+  - first:
+      213: -3308565665929193985
+    second: Ornate Gold Sci-Fi UI Panel_10
+  - first:
+      213: -2633716271089710338
+    second: Ornate Gold Sci-Fi UI Panel_11
+  - first:
+      213: -2863342229235953332
+    second: Ornate Gold Sci-Fi UI Panel_12
+  - first:
+      213: 2784751511515275147
+    second: Ornate Gold Sci-Fi UI Panel_13
+  - first:
+      213: -7634453561840398621
+    second: Ornate Gold Sci-Fi UI Panel_14
+  - first:
+      213: -7607747917320801662
+    second: Ornate Gold Sci-Fi UI Panel_15
+  - first:
+      213: -8104970251035653507
+    second: Ornate Gold Sci-Fi UI Panel_16
+  - first:
+      213: -1707410650543744340
+    second: Ornate Gold Sci-Fi UI Panel_17
+  - first:
+      213: -6251608440672429223
+    second: Ornate Gold Sci-Fi UI Panel_18
+  - first:
+      213: 5724669644077441629
+    second: Ornate Gold Sci-Fi UI Panel_19
+  - first:
+      213: -8223699460402909029
+    second: Ornate Gold Sci-Fi UI Panel_20
+  - first:
+      213: -106469728085211479
+    second: Ornate Gold Sci-Fi UI Panel_21
+  - first:
+      213: -2769904693805879411
+    second: Ornate Gold Sci-Fi UI Panel_22
+  - first:
+      213: -573501070674113799
+    second: Ornate Gold Sci-Fi UI Panel_23
+  - first:
+      213: 7903345187613260883
+    second: Ornate Gold Sci-Fi UI Panel_24
+  - first:
+      213: 2117350993933120066
+    second: Ornate Gold Sci-Fi UI Panel_25
+  - first:
+      213: -638269896732377629
+    second: Ornate Gold Sci-Fi UI Panel_26
+  - first:
+      213: 4515468974543512102
+    second: Ornate Gold Sci-Fi UI Panel_27
+  - first:
+      213: -5162553875989261196
+    second: Ornate Gold Sci-Fi UI Panel_28
+  - first:
+      213: -5503132147469225358
+    second: Ornate Gold Sci-Fi UI Panel_29
+  - first:
+      213: 2780006234038321750
+    second: Ornate Gold Sci-Fi UI Panel_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2121
+        height: 694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cbbd9fdeb9087c0800000000000000
+      internalID: -4071082616741446567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_1
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 683
+        width: 71
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdc316dc8841fdd0800000000000000
+      internalID: -2454100552215966278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_2
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 674
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afda0f4e87efadd60800000000000000
+      internalID: 7915919090247577082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_3
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 691
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812739f04dd43c060800000000000000
+      internalID: 6972502221289386520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_4
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 691
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad75294b9067f1b80800000000000000
+      internalID: -8421882994103265318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_5
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 686
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baac0a4c4b7ef1d0800000000000000
+      internalID: -3315076708108031312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_6
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 675
+        width: 70
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f7c5cc225e48730800000000000000
+      internalID: 4000574306632105733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_7
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 693
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a18e73fc991b570800000000000000
+      internalID: 8480728688590592574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_8
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 681
+        width: 59
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b184a642b2375c0800000000000000
+      internalID: -4218980990514095264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_9
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 677
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45ccec91ce560df0800000000000000
+      internalID: -214379746599058100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_10
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 677
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff59c3e6e0d9512d0800000000000000
+      internalID: -3308565665929193985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_11
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 671
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa08866109237bd0800000000000000
+      internalID: -2633716271089710338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_12
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 667
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c411404c96d5348d0800000000000000
+      internalID: -2863342229235953332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_13
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 669
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f9997debc65a620800000000000000
+      internalID: 2784751511515275147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_14
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 669
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee89404fe8fc0690800000000000000
+      internalID: -7634453561840398621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_15
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 634
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2823067a399db6690800000000000000
+      internalID: -7607747917320801662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_16
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 593
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a49e7af7c558f80800000000000000
+      internalID: -8104970251035653507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_17
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 65
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa1f904f0f0e48e0800000000000000
+      internalID: -1707410650543744340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_18
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 63
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bd2e2ee33dd39a0800000000000000
+      internalID: -6251608440672429223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_19
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52a2bfe5bc127f40800000000000000
+      internalID: 5724669644077441629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_20
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90fc1b69ec8fdd80800000000000000
+      internalID: -8223699460402909029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_21
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 43
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6062ea85eb58ef0800000000000000
+      internalID: -106469728085211479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_22
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 37
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f63084b525f89d0800000000000000
+      internalID: -2769904693805879411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_23
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 25
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fac92490d38a08f0800000000000000
+      internalID: -573501070674113799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_24
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 14
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c3bfc03925ead60800000000000000
+      internalID: 7903345187613260883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_25
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 15
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2423432c287526d10800000000000000
+      internalID: 2117350993933120066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_26
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 27
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edf07e19e86427f0800000000000000
+      internalID: -638269896732377629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_27
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 22
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622a6fdbb1b2aae30800000000000000
+      internalID: 4515468974543512102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_28
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 17
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47418d72a9cea58b0800000000000000
+      internalID: -5162553875989261196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_29
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 17
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272701ef772f0a3b0800000000000000
+      internalID: -5503132147469225358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Gold Sci-Fi UI Panel_30
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652c935d0f0949620800000000000000
+      internalID: 2780006234038321750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate Gold Sci-Fi UI Panel_0: -4071082616741446567
+      Ornate Gold Sci-Fi UI Panel_1: -2454100552215966278
+      Ornate Gold Sci-Fi UI Panel_10: -3308565665929193985
+      Ornate Gold Sci-Fi UI Panel_11: -2633716271089710338
+      Ornate Gold Sci-Fi UI Panel_12: -2863342229235953332
+      Ornate Gold Sci-Fi UI Panel_13: 2784751511515275147
+      Ornate Gold Sci-Fi UI Panel_14: -7634453561840398621
+      Ornate Gold Sci-Fi UI Panel_15: -7607747917320801662
+      Ornate Gold Sci-Fi UI Panel_16: -8104970251035653507
+      Ornate Gold Sci-Fi UI Panel_17: -1707410650543744340
+      Ornate Gold Sci-Fi UI Panel_18: -6251608440672429223
+      Ornate Gold Sci-Fi UI Panel_19: 5724669644077441629
+      Ornate Gold Sci-Fi UI Panel_2: 7915919090247577082
+      Ornate Gold Sci-Fi UI Panel_20: -8223699460402909029
+      Ornate Gold Sci-Fi UI Panel_21: -106469728085211479
+      Ornate Gold Sci-Fi UI Panel_22: -2769904693805879411
+      Ornate Gold Sci-Fi UI Panel_23: -573501070674113799
+      Ornate Gold Sci-Fi UI Panel_24: 7903345187613260883
+      Ornate Gold Sci-Fi UI Panel_25: 2117350993933120066
+      Ornate Gold Sci-Fi UI Panel_26: -638269896732377629
+      Ornate Gold Sci-Fi UI Panel_27: 4515468974543512102
+      Ornate Gold Sci-Fi UI Panel_28: -5162553875989261196
+      Ornate Gold Sci-Fi UI Panel_29: -5503132147469225358
+      Ornate Gold Sci-Fi UI Panel_3: 6972502221289386520
+      Ornate Gold Sci-Fi UI Panel_30: 2780006234038321750
+      Ornate Gold Sci-Fi UI Panel_4: -8421882994103265318
+      Ornate Gold Sci-Fi UI Panel_5: -3315076708108031312
+      Ornate Gold Sci-Fi UI Panel_6: 4000574306632105733
+      Ornate Gold Sci-Fi UI Panel_7: 8480728688590592574
+      Ornate Gold Sci-Fi UI Panel_8: -4218980990514095264
+      Ornate Gold Sci-Fi UI Panel_9: -214379746599058100
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
