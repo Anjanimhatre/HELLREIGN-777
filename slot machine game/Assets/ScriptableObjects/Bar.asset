@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
   symbolName: Bar
   sprite: {fileID: 6086993586642819328, guid: 44d2a54741f492d46a16478a11e0aa3b, type: 3}
-  payoutMultiplier: 25
-  weight: 3
+  payoutMultiplier: 9
+  weight: 2

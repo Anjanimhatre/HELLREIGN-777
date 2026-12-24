@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
   symbolName: Seven
   sprite: {fileID: -6438556740286475398, guid: fbc68577b0836c84394be7df92fab8c4, type: 3}
-  payoutMultiplier: 60
-  weight: 2
+  payoutMultiplier: 30
+  weight: 1

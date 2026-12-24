@@ -47,9 +47,17 @@ namespace SlotGame
         [SerializeField] private float winCelebrationTime = 1.5f;
         [SerializeField] private float bigWinCelebrationTime = 3.2f;
 
+        [Header("Side Rows (top and bottom)")]
+        [Tooltip("Chance that a top or bottom row that happens to match is kept as a win (0 = side rows never win, 1 = every match pays).")]
+        [SerializeField, Range(0f, 1f)] private float sideRowWinChance = 0.5f;
+        [Tooltip("Top and bottom rows pay this share of the symbol's multiplier (1 = full, 0 = side rows never pay).")]
+        [SerializeField, Range(0f, 1f)] private float sideRowPayoutShare = 0.5f;
+
         [Header("TESTING ONLY")]
         [Tooltip("When ticked, every spin lands the jackpot symbol (777) on the middle row so you can test the coin shower. UNTICK before building the final game!")]
         [SerializeField] private bool forceJackpotForTesting = false;
+        [Tooltip("Prints the chosen symbols of every spin to the Console (also visible in the browser console with F12).")]
+        [SerializeField] private bool logSpinResults = false;
 
         // Rows to check, top to bottom. Row 0 is the golden pay line (middle).
         private static readonly int[] RowsToCheck = { 1, 0, -1 };
@@ -61,7 +69,9 @@ namespace SlotGame
 
         private void Start()
         {
-            rng = new System.Random(); // seeded from the system clock, so results differ every run
+            // Seeded from a fresh GUID and the clock, so every play session starts differently.
+            rng = new System.Random(System.Guid.NewGuid().GetHashCode() ^ System.Environment.TickCount);
+            LogSymbols();
             wallet = new Wallet(startingBalance);
             wallet.Changed += RefreshUI;
 
@@ -80,6 +90,44 @@ namespace SlotGame
             RefreshUI();
             uiManager.SetWin(0);
             uiManager.ShowMessage("Press SPIN or pull the lever!");
+        }
+
+        /// <summary>
+        /// Prints the symbols the game really loaded (weight and multiplier) and warns about a symbol
+        /// that is missing or listed twice, because a duplicate makes that symbol appear more often.
+        /// </summary>
+        private void LogSymbols()
+        {
+            if (symbols == null || symbols.Length == 0)
+            {
+                Debug.LogError("SlotMachine: the Symbols list is empty.");
+                return;
+            }
+
+            System.Text.StringBuilder text = new System.Text.StringBuilder("Symbols loaded: ");
+            int totalWeight = 0;
+            for (int i = 0; i < symbols.Length; i++)
+            {
+                if (symbols[i] == null)
+                {
+                    Debug.LogWarning("SlotMachine: Symbols element " + i + " is empty (None).");
+                    continue;
+                }
+
+                for (int j = 0; j < i; j++)
+                {
+                    if (symbols[j] == symbols[i])
+                    {
+                        Debug.LogWarning("SlotMachine: '" + symbols[i].SymbolName + "' is in the Symbols list more than once (elements "
+                                         + j + " and " + i + "). It will appear much more often. Remove the duplicate.");
+                    }
+                }
+
+                totalWeight += symbols[i].Weight;
+                text.Append("[" + i + "] " + symbols[i].SymbolName + " (weight " + symbols[i].Weight + ", x" + symbols[i].PayoutMultiplier + ")  ");
+            }
+            text.Append("| total weight " + totalWeight);
+            Debug.Log(text.ToString());
         }
 
         private void OnSpinRequested()
@@ -131,12 +179,13 @@ namespace SlotGame
             }
             SetRowHighlights(null);
 
-            // 2. Decide the pay line result first (RNG), then 3. animate the reels towards it.
-            int[] results = RollResults();
+            // 2. Decide the whole 3 x 3 result first (RNG), then 3. animate the reels towards it.
+            RollGrid(out int[] top, out int[] middle, out int[] bottom);
+            if (logSpinResults) LogGrid(top, middle, bottom);
             for (int i = 0; i < reels.Length; i++)
             {
                 float spinTime = firstReelSpinTime + i * delayBetweenReels;
-                StartCoroutine(reels[i].SpinRoutine(results[i], spinTime));
+                StartCoroutine(reels[i].SpinRoutine(top[i], middle[i], bottom[i], spinTime));
             }
 
             // Lever goes down briefly while the reels start.
@@ -161,9 +210,15 @@ namespace SlotGame
             {
                 if (!IsRowWinning(row, out SymbolData rowSymbol)) continue;
 
+                // The pay line pays in full; the top and bottom rows pay a share of the multiplier.
+                float share = row == PayLineRow ? 1f : sideRowPayoutShare;
+                if (share <= 0f) continue;
+
+                int rowPayout = Mathf.Max(1, Mathf.RoundToInt(wallet.CurrentBet * rowSymbol.PayoutMultiplier * share));
+
                 winningRows.Add(row);
-                totalPayout += wallet.CurrentBet * rowSymbol.PayoutMultiplier;
-                winParts.Add(rowSymbol.SymbolName + " x" + rowSymbol.PayoutMultiplier);
+                totalPayout += rowPayout;
+                winParts.Add(rowSymbol.SymbolName + " x" + (rowSymbol.PayoutMultiplier * share).ToString("0.#"));
                 if (row == PayLineRow) payLineSymbol = rowSymbol;
             }
 
@@ -216,27 +271,174 @@ namespace SlotGame
             uiManager.SetControlsInteractable(true);
         }
 
-        /// <summary>Picks one symbol index per reel (for the pay line) using weighted RNG.</summary>
-        private int[] RollResults()
+        /// <summary>
+        /// Decides the whole 3 x 3 result before the reels move.
+        ///   - Middle row (pay line): weighted RNG, so the odds follow the symbol weights.
+        ///   - Top and bottom rows: the same weighted RNG, so every symbol shows up on every row
+        ///     as often as its weight says (a rare symbol stays rare everywhere).
+        ///   - A top or bottom row that matches on all reels is only kept with probability
+        ///     'sideRowWinChance'; otherwise one symbol is changed so it does not match.
+        /// </summary>
+        private void RollGrid(out int[] top, out int[] middle, out int[] bottom)
         {
-            int[] results = new int[reels.Length];
+            int count = reels.Length;
+            top = new int[count];
+            middle = new int[count];
+            bottom = new int[count];
 
-            // TESTING: put the jackpot symbol (777) on the middle row of every reel.
-            if (forceJackpotForTesting)
+            int jackpotIndex = System.Array.IndexOf(symbols, GetJackpotSymbol());
+            for (int i = 0; i < count; i++)
             {
-                int jackpotIndex = System.Array.IndexOf(symbols, GetJackpotSymbol());
-                for (int i = 0; i < results.Length; i++)
+                middle[i] = forceJackpotForTesting ? jackpotIndex : PickWeightedSymbolIndex();
+                top[i] = PickWeightedSymbolIndex();
+                bottom[i] = PickWeightedSymbolIndex();
+            }
+
+            BreakSideRowMatch(top, middle, bottom);
+            BreakSideRowMatch(bottom, middle, top);
+        }
+
+        /// <summary>If a side row matches on every reel and was not chosen to stay a win, change one symbol.</summary>
+        private void BreakSideRowMatch(int[] row, int[] middle, int[] otherSide)
+        {
+            if (!AllEqual(row)) return;
+            if (rng.NextDouble() < sideRowWinChance) return; // this one stays a real win
+
+            int reel = rng.Next(row.Length);
+            row[reel] = PickSymbolExcept(row[reel]); // a different symbol, picked by weight
+        }
+
+        /// <summary>
+        /// Random symbol index that is not in 'excluded'. If there are too few symbols to avoid them all,
+        /// the later exclusions are dropped one by one (the first is the most important).
+        /// </summary>
+        private int PickSymbolExcept(params int[] excluded)
+        {
+            for (int keep = excluded.Length; keep >= 1; keep--)
+            {
+                List<int> options = new List<int>();
+                for (int s = 0; s < symbols.Length; s++)
                 {
-                    results[i] = jackpotIndex;
+                    bool blocked = false;
+                    for (int e = 0; e < keep; e++)
+                    {
+                        if (excluded[e] == s) blocked = true;
+                    }
+                    if (!blocked) options.Add(s);
                 }
-                return results;
+
+                if (options.Count > 0) return PickWeighted(options);
+            }
+            return rng.Next(symbols.Length);
+        }
+
+        /// <summary>
+        /// Checks the real odds: runs the same roll code as the game 100,000 times and prints, for every
+        /// symbol, its weight, multiplier and how often it wins on the pay line and on the side rows,
+        /// plus the overall win rate and return. Use it from the Inspector: click the three dots (or
+        /// right-click the header) of the Slot Machine component and choose "Simulate 100000 Spins".
+        /// </summary>
+        [ContextMenu("Simulate 100000 Spins (see Console)")]
+        private void SimulateSpins()
+        {
+            const int spins = 100000;
+            if (rng == null) rng = new System.Random();
+
+            bool savedForce = forceJackpotForTesting;
+            forceJackpotForTesting = false; // measure the normal game, not the test mode
+
+            int symbolCount = symbols.Length;
+            int[] paylineWins = new int[symbolCount];
+            int[] sideWins = new int[symbolCount];
+            int winningSpins = 0;
+            double returned = 0; // total paid back for a bet of 1
+
+            for (int n = 0; n < spins; n++)
+            {
+                RollGrid(out int[] top, out int[] middle, out int[] bottom);
+                bool anyWin = false;
+
+                if (AllEqual(middle))
+                {
+                    paylineWins[middle[0]]++;
+                    returned += symbols[middle[0]].PayoutMultiplier;
+                    anyWin = true;
+                }
+                if (sideRowPayoutShare > 0f)
+                {
+                    if (AllEqual(top))
+                    {
+                        sideWins[top[0]]++;
+                        returned += symbols[top[0]].PayoutMultiplier * sideRowPayoutShare;
+                        anyWin = true;
+                    }
+                    if (AllEqual(bottom))
+                    {
+                        sideWins[bottom[0]]++;
+                        returned += symbols[bottom[0]].PayoutMultiplier * sideRowPayoutShare;
+                        anyWin = true;
+                    }
+                }
+                if (anyWin) winningSpins++;
             }
 
-            for (int i = 0; i < results.Length; i++)
+            forceJackpotForTesting = savedForce;
+
+            System.Text.StringBuilder report = new System.Text.StringBuilder();
+            report.AppendLine("SIMULATION: " + spins + " spins, " + reels.Length + " reels");
+            for (int i = 0; i < symbolCount; i++)
             {
-                results[i] = PickWeightedSymbolIndex();
+                report.AppendLine(string.Format("  {0}: weight {1}, x{2} | pay line wins {3:0.00}% | side row wins {4:0.00}%",
+                    symbols[i].SymbolName, symbols[i].Weight, symbols[i].PayoutMultiplier,
+                    paylineWins[i] * 100.0 / spins, sideWins[i] * 100.0 / spins));
             }
-            return results;
+            report.AppendLine(string.Format("  Spins with any win: {0:0.0}% (about 1 in {1:0})",
+                winningSpins * 100.0 / spins, winningSpins > 0 ? (double)spins / winningSpins : 0));
+            report.AppendLine(string.Format("  Return to player: {0:0.0}% (small rounding of payouts ignored)", returned * 100.0 / spins));
+            Debug.Log(report.ToString());
+        }
+
+        private void LogGrid(int[] top, int[] middle, int[] bottom)
+        {
+            Debug.Log("Spin result  top: " + RowNames(top) + "  | pay line: " + RowNames(middle) + "  | bottom: " + RowNames(bottom));
+        }
+
+        private string RowNames(int[] row)
+        {
+            string text = "";
+            foreach (int index in row)
+            {
+                text += symbols[index].SymbolName + " ";
+            }
+            return text.Trim();
+        }
+
+        /// <summary>Picks one of the given symbol indexes, using each symbol's weight (rare symbols stay rare).</summary>
+        private int PickWeighted(List<int> options)
+        {
+            int total = 0;
+            foreach (int option in options)
+            {
+                total += Mathf.Max(0, symbols[option].Weight);
+            }
+            if (total <= 0) return options[rng.Next(options.Count)];
+
+            int roll = rng.Next(total);
+            foreach (int option in options)
+            {
+                roll -= Mathf.Max(0, symbols[option].Weight);
+                if (roll < 0) return option;
+            }
+            return options[options.Count - 1];
+        }
+
+        private static bool AllEqual(int[] values)
+        {
+            for (int i = 1; i < values.Length; i++)
+            {
+                if (values[i] != values[0]) return false;
+            }
+            return true;
         }
 
         /// <summary>
