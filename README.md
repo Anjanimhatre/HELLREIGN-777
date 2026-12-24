@@ -2,6 +2,7 @@
 
 A three-reel slot machine built in Unity 6 for the Slot Game assignment. Pick a bet, pull the lever (or press **SPIN**), and win when all three reels show the same symbol on any of the three visible rows. Seven-Seven-Seven on the golden pay line is the **JACKPOT**.
 
+**Play online:** https://hellreign-777-eight.vercel.app
 
 ## Game Overview
 
@@ -9,7 +10,7 @@ A three-reel slot machine built in Unity 6 for the Slot Game assignment. Pick a 
 - **Any row wins:** three of the same symbol on the top, middle or bottom row is a win.
 - **The golden pay line is the middle row.** Seven on all three reels on the pay line is the **JACKPOT** (big win).
 - Start with a balance of **1000**. There are seven bet levels: **5 / 10 / 20 / 50 / 100 / 200 / 500** (change them in `Wallet.cs`). Use the arrow buttons, or the **MAX** button to set the highest bet you can afford.
-- Each winning row pays **bet x symbol multiplier**. If more than one row wins, the payouts add up.
+- The pay line pays **bet x symbol multiplier**. The top and bottom rows pay half of the multiplier (adjustable). If more than one row wins, the payouts add up.
 - The lever and the SPIN button both start a spin. Controls are disabled while the reels are moving.
 - If the balance falls below the chosen bet, the bet is lowered automatically. If the player runs out of credits, the balance resets.
 
@@ -17,20 +18,20 @@ A three-reel slot machine built in Unity 6 for the Slot Game assignment. Pick a 
 
 | Symbol | Multiplier | Weight (pay line) | Chance of 3 in a row on the pay line |
 |---|---|---|---|
-| Seven | x60 | 2 | 0.29% |
-| BAR | x25 | 3 | 0.98% |
-| Bell | x12 | 4 | 2.33% |
-| Cherry | x6 | 5 | 4.56% |
+| Seven | x30 | 1 | 0.29% |
+| BAR | x9 | 2 | 2.33% |
+| Bell | x4 | 2 | 2.33% |
+| Cherry | x3 | 2 | 2.33% |
 
-- The **pay line** result is chosen by weighted RNG before the reels move, so its odds depend only on the weights above. On its own the pay line returns about **97.4%** (sum of probability x multiplier over all symbols).
-- The **top and bottom rows** are not weighted. They show whatever symbols sit next to the pay line symbol on the reel strip, so their chance comes from the strip, where every symbol appears equally often. These rows add extra winning chances on top of the pay line figures above.
+- The **pay line** result is chosen by weighted RNG before the reels move, so its odds depend only on the weights above. On its own the pay line returns about **46%** (sum of probability x multiplier over all symbols); the side rows add the rest.
+- The **top and bottom rows** use the same weights as the pay line, and a matching side row is only kept as a win with a set chance (`Side Row Win Chance`) and pays a share of the multiplier (`Side Row Payout Share`, half of the multiplier). Both settings are on the `SlotMachine` component, so the side-row odds can be tuned without changing code. Measured with the built-in simulation (100,000 spins, right-click the `SlotMachine` component and choose *Simulate 100000 Spins*): with every matching side row paying, about **18% of spins win (roughly 1 in 5)** and the return to player is about **101%**.
 - Payouts and weights live in `SymbolData` assets, so they can be tuned in the Inspector without changing code.
 
 ## Instructions to Run the WebGL Build
 
 The build is in [`/Build/WebGL`](Build/WebGL).
 
-**Option 1: play online.** Use the link at the top of this README (GitHub Pages).
+**Option 1: play online.** Use the link at the top of this README (hosted on Vercel).
 
 **Option 2: run locally.** Browsers block WebGL games opened straight from disk (`file://`), so serve the folder with a small web server:
 
@@ -38,7 +39,7 @@ The build is in [`/Build/WebGL`](Build/WebGL).
 2. Run `python -m http.server 8000`
 3. Open http://localhost:8000 in your browser.
 
-**Option 3: open in Unity.** Open the project with Unity 6 (6000.7.0f1), open `Assets/Scenes/SampleScene`, and press Play. For the best view use a Game-view resolution of **2400 x 1000** (the canvas reference resolution).
+**Option 3: open in Unity.** Open the project with Unity 6 (6000.7.0f1), open `Assets/Scenes/SampleScene`, and press Play. For the best view use a Game-view resolution of **1100 x 1000** (the canvas reference resolution).
 
 Audio starts after the first click, as browsers require a user action before playing sound.
 
@@ -47,7 +48,7 @@ Audio starts after the first click, as browsers require a user action before pla
 **Gameplay**
 - Win on any of 3 rows; the golden middle row is the pay line.
 - Jackpot (777 on the pay line) is the only big win.
-- Several rows can win in one spin and are paid together; the message lists each one, for example `YOU WIN!  Cherry x6  +  Bell x12`.
+- Several rows can win in one spin and are paid together; the message lists each one, for example `YOU WIN!  Cherry x3  +  Bell x3`.
 - Weighted symbols: rare symbols pay more, common ones pay less.
 - **Seven bet levels** (5, 10, 20, 50, 100, 200, 500) and a **MAX** button that sets the highest bet you can afford.
 - The bet is lowered automatically if the balance falls below it, and the balance resets when the player is out of credits.
@@ -74,9 +75,9 @@ Audio starts after the first click, as browsers require a user action before pla
 
 ## Thought Process / Approach
 
-**The pay line result is chosen before the animation.** When the player spins, `SlotMachine` picks a symbol for each reel with a weighted random number generator (`System.Random`). Then it tells each reel which symbol to land on in the middle row. The animation can never change that outcome. The top and bottom rows are whatever neighbours the reel strip puts next to it, and all three rows are checked once the reels have stopped.
+**The whole 3 x 3 result is chosen before the animation.** When the player spins, `SlotMachine` picks the pay line symbol for each reel with a weighted random number generator (`System.Random`), then picks the top and bottom symbols. It tells each reel exactly which three symbols to land on, so the animation can never change the outcome. The three rows are checked once the reels have stopped.
 
-**One number drives each reel.** Each `Reel` keeps a looping strip of symbols and a single `scroll` value that says which strip position is in the middle row. Five symbol images are used per reel (rows -2 to +2); a mask shows only the middle three. Each frame the images get the right sprite and position, so a reel can spin forever without creating objects. The stop is an ease-out curve with a small overshoot. Its duration is chosen so the speed matches the spinning speed at the moment it begins, which avoids a visible jerk.
+**One number drives each reel.** Each `Reel` keeps a looping strip of symbols and a single `scroll` value that says which strip position is in the middle row. Each reel keeps five symbol images (rows -2 to +2) so it can spin without gaps; the win check uses the three rows +1, 0 (pay line) and -1. Each frame the images get the right sprite and position, so a reel can spin forever without creating objects. The stop is an ease-out curve with a small overshoot. Its duration is chosen so the speed matches the spinning speed at the moment it begins, which avoids a visible jerk.
 
 **The strip is built from shuffled copies of every symbol.** Each symbol appears at regular intervals, so a reel never needs to travel far to reach a particular one.
 
