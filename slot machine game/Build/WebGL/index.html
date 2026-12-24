@@ -3,6 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <title>Unity Web Player | slot machine game</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
@@ -32,9 +34,57 @@
         height: 100% !important;
         touch-action: none;
       }
+
+      /* Loading percentage under the progress bar */
+      #load-percent {
+        margin-top: 10px;
+        color: #fff;
+        font: 14px sans-serif;
+        text-align: center;
+      }
+
+      /* "Rotate your phone" screen, shown only on touch devices held upright */
+      #rotate-hint {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 100;
+        background: #000;
+        color: #fff;
+        font: 18px sans-serif;
+        text-align: center;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      #rotate-hint .phone {
+        width: 54px;
+        height: 96px;
+        border: 4px solid #fff;
+        border-radius: 12px;
+        margin-bottom: 24px;
+        animation: turn 2.2s ease-in-out infinite;
+      }
+      @keyframes turn {
+        0%, 20%   { transform: rotate(0deg); }
+        60%, 100% { transform: rotate(-90deg); }
+      }
+      @media (orientation: portrait) and (pointer: coarse) {
+        #rotate-hint { display: flex; }
+      }
     </style>
   </head>
   <body>
+    <div id="rotate-hint">
+      <div class="phone"></div>
+      <div>Please rotate your phone<br>to play in landscape</div>
+    </div>
+
     <div id="unity-container">
       <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" tabindex="-1"></canvas>
@@ -44,6 +94,7 @@
             <div id="unity-progress-bar-empty">
               <div id="unity-progress-bar-full"></div>
             </div>
+            <div id="load-percent">Loading... 0%</div>
           </div>
         </div>
       </div>
@@ -51,6 +102,7 @@
     </div>
     <script>
       let canvas = document.querySelector("#unity-canvas");
+      const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
 
       // Shows a temporary message banner for a few seconds, or
       // a permanent error message on top of the canvas if type=='error'.
@@ -77,9 +129,8 @@
       var loaderUrl = buildUrl + "/WebGL.loader.js";
       var config = {
         arguments: [],
-        // These names are for a build with Compression Format set to Disabled
-        // (needed for GitHub Pages). If your Build folder has files ending in ".br",
-        // add ".br" to the end of the three lines below.
+        // These names are for a build with Compression Format set to Disabled.
+        // If your Build folder has files ending in ".br", add ".br" to the end of the three lines below.
         dataUrl: buildUrl + "/WebGL.data",
         frameworkUrl: buildUrl + "/WebGL.framework.js",
         codeUrl: buildUrl + "/WebGL.wasm",
@@ -93,22 +144,37 @@
         showBanner: unityShowBanner,
       };
 
+      // Phones have very high pixel density. Drawing fewer pixels makes the game
+      // load and run noticeably smoother, with little visible difference.
+      if (isMobile) {
+        config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+      }
+
       var script = document.createElement("script");
       script.src = loaderUrl;
       script.onload = () => {
         const loadingContainer = document.querySelector("#unity-loading-container");
         const progressBarFull = document.querySelector("#unity-progress-bar-full");
+        const percentText = document.querySelector("#load-percent");
 
         createUnityInstance(canvas, config, (progress) => {
           loadingContainer.style.display = progress < 1 ? "block" : "none";
           progressBarFull.style.width = 100 * progress + "%";
+          percentText.textContent = "Loading... " + Math.round(100 * progress) + "%";
         }).then((unityInstance) => {
           loadingContainer.style.display = "none";
-          // Browsers only allow real fullscreen after a tap or click,
-          // so go fullscreen on the player's first one.
-          canvas.addEventListener("pointerup", () => {
-            unityInstance.SetFullscreen(1);
-          }, { once: true });
+
+          // On phones, the first tap goes fullscreen and tries to lock landscape.
+          // (Browsers only allow both after a tap. iPhones allow neither, so the
+          // "rotate your phone" screen is what guides players there.)
+          if (isMobile) {
+            canvas.addEventListener("pointerup", () => {
+              unityInstance.SetFullscreen(1);
+              if (screen.orientation && screen.orientation.lock) {
+                screen.orientation.lock("landscape").catch(() => {});
+              }
+            }, { once: true });
+          }
         }).catch((message) => {
           alert(message);
         });
